@@ -19,7 +19,7 @@ import { Pagination } from "./Pagination";
 import { Button } from "./ui/Button";
 import { CategorySelect } from "./ui/CategorySelect";
 
-const LIMIT = 6;
+const LIMIT = 12;
 
 function StatBadge({ label, value, accent }) {
   return (
