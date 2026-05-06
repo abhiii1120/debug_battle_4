@@ -34,14 +34,14 @@ export function ProductCard({ product, onEdit, onDelete }) {
     return () => clearInterval(timer);
   }, []);
 
-  const expensiveCalculation = () => {
-    let result = 0;
-    for (let i = 0; i < 20000000; i++) {
-      result += i;
-    }
-    return result;
-  };
-  expensiveCalculation();
+  // const expensiveCalculation = () => {
+  //   let result = 0;
+  //   for (let i = 0; i < 20000000; i++) {
+  //     result += i;
+  //   }
+  //   return result;
+  // };
+  // expensiveCalculation();
 
   return (
     <div
