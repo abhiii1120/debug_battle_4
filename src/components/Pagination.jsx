@@ -14,11 +14,10 @@ export function Pagination({ page, pages, onPageChange }) {
     }
   }
 
-  nums.reverse();
 
-  useEffect(() => {
-    onPageChange(page);
-  }, [onPageChange]);
+  // useEffect(() => {
+  //   onPageChange(page);
+  // }, [onPageChange]);
 
   return (
     <div className="flex items-center justify-center gap-1.5 py-4">
@@ -35,7 +34,7 @@ export function Pagination({ page, pages, onPageChange }) {
         n === '…' ? (
           <span key={`ellipsis-${i}`} className="px-2 text-sm" style={{ color: 'var(--text-muted)' }}>…</span>
         ) : (
-          <button
+          <button key={i}
             onClick={() => onPageChange(n)}
             className="min-w-[32px] h-8 rounded-lg text-sm font-medium transition-all duration-200"
             style={{

@@ -2,7 +2,7 @@ import * as Select from '@radix-ui/react-select';
 import { ChevronDown, Check } from 'lucide-react';
 import { clsx } from 'clsx';
 
-export const CATEGORIES = ['Electronics', 'Clothing', 'Books', 'Food', 'Sports', 'Home', 'Other'];
+export const CATEGORIES = ['Electronics', 'Accessories', 'Clothing', 'Books', 'Food', 'Sports', 'Home', 'Other'];
 
 const ALL_SENTINEL = '__all__';
 
